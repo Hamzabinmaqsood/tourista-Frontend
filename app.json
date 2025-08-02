@@ -16,6 +16,12 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBEzfrZQyyX4RJU8ZQcp7AiGKjDpF2vsFE"
+        }
+      },
+      "package": "com.yourname.touristamobile",
       "edgeToEdgeEnabled": true
     },
     "web": {
